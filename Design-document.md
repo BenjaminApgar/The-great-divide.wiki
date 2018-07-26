@@ -28,7 +28,16 @@ Updates and crude headline upvoting
 
 Schedule:
 
+Week 1:
+UI
+Daily article list
+Article uploading
 
+Week 2:
+Rest of tasks (EDIT IN MORE DETAIL TOMORROW)
+
+Week 3:
+See when we get there. (ASK WHAT THIS ENTAILS)
 
 
 Predictions:
